@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 import Art from "./Art";
 
 // EDIT THESE
-const WHATSAPP = "919999999999"; // country code + number, no + or spaces
-const PHONE_LABEL = "+91 99999 99999";
+const WHATSAPP = "918824615145"; // country code + number, no + or spaces
+const PHONE_LABEL = "+91 88246 15145";
 
 const cats = [
   { k: "dj", name: "DJ and sound", d: "Speakers, console and party lights for baraat, sangeet and every dance floor." },
